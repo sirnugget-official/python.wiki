@@ -1,0 +1,1 @@
+Welcome! In this wiki you can learn almost everything you would ever want to know about Python!
